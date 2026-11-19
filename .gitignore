@@ -1,0 +1,12 @@
+# Virtual environment — never commit (996MB of third-party packages)
+.venv/
+
+# Python bytecode caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS noise
+.DS_Store
